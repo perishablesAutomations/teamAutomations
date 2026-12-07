@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:57:17.575Z",
+  "generated_at": "2026-12-07T14:57:25.492Z",
   "diaria": [
     {
       "id": "bngEnuYgl06PpPZDJZkMM5gACDOA",
@@ -223,6 +223,16 @@
     }
   ],
   "semanal": [
+    {
+      "id": "NUMBNMbJckGUMRy4Rurpo5gAMYIe",
+      "titulo": "liquidacion de las Chawbs",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "semanal"
+    },
     {
       "id": "hr1nHN71OUKPtqRVpCQrwJgABE_N",
       "titulo": "Resumen de tipo de cajas CDM paso 1 para colombia",
