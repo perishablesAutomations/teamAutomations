@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:38:02.561Z",
+  "generated_at": "2026-12-10T22:57:28.777Z",
   "diaria": [
     {
       "id": "bngEnuYgl06PpPZDJZkMM5gACDOA",
@@ -223,6 +223,26 @@
     }
   ],
   "semanal": [
+    {
+      "id": "hm6My8DtsECu-MGOolbEg5gAGLxJ",
+      "titulo": "FWB peso cobrable KLM",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "semanal"
+    },
+    {
+      "id": "K5oyP6hENUK00s4Uo4o0fZgAG49a",
+      "titulo": "no deje confirmar el po si tiene el campo de precio en cero - DV",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "semanal"
+    },
     {
       "id": "NUMBNMbJckGUMRy4Rurpo5gAMYIe",
       "titulo": "liquidacion de las Chawbs",
