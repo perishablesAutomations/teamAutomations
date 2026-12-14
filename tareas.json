@@ -1,19 +1,9 @@
 {
-  "generated_at": "2026-12-14T20:57:44.700Z",
+  "generated_at": "2026-12-14T22:57:48.781Z",
   "diaria": [
     {
-      "id": "bngEnuYgl06PpPZDJZkMM5gACDOA",
-      "titulo": "Revisar si la reasignacion de guia, deja en blanco la DAE",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "Ys-I_Ul37kmmtvuw4fG0KJgAMMZV",
-      "titulo": "Documentar casos de facturación paso 5",
+      "id": "d7-82SEPFEKNIcB8SmJyepgAP9E-",
+      "titulo": "Error ups en proformas",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
@@ -22,8 +12,8 @@
       "deposito": "diaria"
     },
     {
-      "id": "tDEHzEIOSU-8N1bBY8S49JgAE9MG",
-      "titulo": "Test Envío de pre alertas broker adicional",
+      "id": "gvDMQKkJnEqTEcG_3iroZJgAA870",
+      "titulo": "Ajustes de pesos en performance aerolínea",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
@@ -32,8 +22,8 @@
       "deposito": "diaria"
     },
     {
-      "id": "t-7Our59m0-xJ_5peiE1rZgAI8ok",
-      "titulo": "Test bug destinatarios envios masivos eventos track",
+      "id": "AuEXqfuYEUaoLyzXfDdUZpgAFo3C",
+      "titulo": "Ticket creación eventos sin track",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
@@ -42,8 +32,18 @@
       "deposito": "diaria"
     },
     {
-      "id": "98zcpINWMkiFMnIZP9yxvJgAFNIt",
-      "titulo": "Test cantidad de HAWB confirmadas en el paso 3 CDM",
+      "id": "NUMBNMbJckGUMRy4Rurpo5gAMYIe",
+      "titulo": "liquidacion de las Chawbs",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "diaria"
+    },
+    {
+      "id": "bngEnuYgl06PpPZDJZkMM5gACDOA",
+      "titulo": "Revisar si la reasignacion de guia, deja en blanco la DAE",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
@@ -62,18 +62,8 @@
       "deposito": "diaria"
     },
     {
-      "id": "4WUfvlgvXUC6-gW0S2tmi5gABw5P",
-      "titulo": "Test caso pesos y piezas reporte de reservas",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
       "id": "uNJ1wgW5MEGzPvPJOyJunJgAJn8g",
-      "titulo": "Para Test Corte doble tarifa",
+      "titulo": "Replantear doble tarifa",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
@@ -82,48 +72,8 @@
       "deposito": "diaria"
     },
     {
-      "id": "HyLX3q0snEqP5bExOu_abpgAJy_V",
-      "titulo": "Alerta guías utilizadas sin librear",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Moreno, Sebastian / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "6TxuqngZtkOEZmZHs66LXZgAFFzw",
-      "titulo": "Parametrizacion fleurametz",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "kCdzXrQA3EiS8uScgfVEJ5gAPd1g",
-      "titulo": "Metodo para obtener archivo transmitidos PO.",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Moreno, Sebastian / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "gQRsBYAsPk-QkIZ5JgqK65gALYsQ",
-      "titulo": "Ticket de piezas sin ubicación",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Moreno, Sebastian / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "WquGPd6Ul0W1CsC3tVDEsJgAEN5w",
-      "titulo": "Ticket factura proforma, esta sacando lineas con piezas en cero",
+      "id": "CLd2qy6OaU6DxaFYvdWhMpgAFxqZ",
+      "titulo": "Asignar ticket agrupaciones",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
@@ -142,18 +92,8 @@
       "deposito": "diaria"
     },
     {
-      "id": "4iceDlZYSU698S_n_NOeP5gAKFGa",
-      "titulo": "Test Ajuste devoluciones por lectura",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "zm8-Nx8upkilBAm65AuWWJgAAxxu",
-      "titulo": "Test etiquetas bodega con piezas bodega",
+      "id": "ypbFqwsoPEaS0qJbnCy4FJgAIuw1",
+      "titulo": "TEST Formatos de reservas aerolínea",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
@@ -172,16 +112,6 @@
       "deposito": "diaria"
     },
     {
-      "id": "LBm9X2ZBA0CwRoRgYRcMXZgANz25",
-      "titulo": "Dashboard managers CCL",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Moreno, Sebastian / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
       "id": "6Cd9AAFGKU-6tl5TNTeDepgAFIHJ",
       "titulo": "Tolerancia capacidad ubicación",
       "descripcion": "",
@@ -192,31 +122,21 @@
       "deposito": "diaria"
     },
     {
-      "id": "QsQPgznsyUiZKXbCJwuVTJgAKAa0",
-      "titulo": "Reprogramar parcialmente piezas de bodega a otra master",
+      "id": "a9k3I_pkb0uCpUTgRaWoJJgAPOUf",
+      "titulo": "Revisar casos donde todavía no funciona el prorrateo",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "diaria"
+    },
+    {
+      "id": "uBMNV6SbWk6JCpr-RWT_BZgAFcUD",
+      "titulo": "Poner ticket para que el envio de documentos coja el set up de asignacion de brokers del new",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "a9k3I_pkb0uCpUTgRaWoJJgAPOUf",
-      "titulo": "Prueba prorrateo con peso fisico y volumen WH y comapara con el legacy.",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
-    {
-      "id": "I4gUwpHI50qnDGlJ8DdBQJgAMlma",
-      "titulo": "Revisar cuando se excede del peso del coeficiente de bodega, que salga la alerta en el paso 2 el “Cargar pesos WH”",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
       "fecha_limite": "",
       "prioridad": 5,
       "deposito": "diaria"
@@ -225,30 +145,10 @@
   "semanal": [
     {
       "id": "hm6My8DtsECu-MGOolbEg5gAGLxJ",
-      "titulo": "FWB peso cobrable KLM",
+      "titulo": "FWB peso cobrable KLM PESO_COB",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "K5oyP6hENUK00s4Uo4o0fZgAG49a",
-      "titulo": "no deje confirmar el po si tiene el campo de precio en cero - DV",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "NUMBNMbJckGUMRy4Rurpo5gAMYIe",
-      "titulo": "liquidacion de las Chawbs",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
       "fecha_limite": "",
       "prioridad": 5,
       "deposito": "semanal"
@@ -274,61 +174,11 @@
       "deposito": "semanal"
     },
     {
-      "id": "CLd2qy6OaU6DxaFYvdWhMpgAFxqZ",
-      "titulo": "Asignar ticket SCAFRESH-4310",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
       "id": "VfBcgPnAZ0GVLJC3FjGx95gANc1U",
       "titulo": "Validar - Ajuste tarifas con rutas intermedias - caso Jaime",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "eDpaInRTv0GTLoaPb2Ff15gAI2ah",
-      "titulo": "Revisar parcial el caso especial automatico",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "oHZpruqZnU2uv1kSDOG5NZgABU73",
-      "titulo": "Revisar corte de guias con doble tarifa",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Moreno, Sebastian / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "PWMTp-38CkaLsQHnMl3HuZgAO3YC",
-      "titulo": "Actualizar las direcciones de los documentos con la direccion NUEVAS",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "ypbFqwsoPEaS0qJbnCy4FJgAIuw1",
-      "titulo": "TEST Formatos de reservas aerolínea",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
       "fecha_limite": "",
       "prioridad": 5,
       "deposito": "semanal"
@@ -344,61 +194,11 @@
       "deposito": "semanal"
     },
     {
-      "id": "3CC2rj2ksUyPF-g4Bbox4JgADAWa",
-      "titulo": "Test ajuste de reporte ingreso bodega",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
       "id": "odA5mz00wEahYl2rv03QzpgAHq8B",
       "titulo": "Ajuste nuevo campo XML certificado fitosanitarios",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "iTAt8gDAPEy-ZGmAfa134JgAK1nl",
-      "titulo": "Identificar restricciones implementación EC",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "HDrY8EODV0e_QcAr7Hrz9pgANBdO",
-      "titulo": "Documentar llenado de campo CDM paso 1 con factura.",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Moreno, Sebastian / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "mWI8cq-Vtki0lG_ulJajeZgAOG9q",
-      "titulo": "alerta guardar y completar",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "A51VQj6MdUywyXDsBXWq0JgAEo5E",
-      "titulo": "Endosos masivos EC y seleccionar docs",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
       "fecha_limite": "",
       "prioridad": 5,
       "deposito": "semanal"
@@ -429,26 +229,6 @@
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "OFzuv_jv0U-tzytJ-FLMNpgANOkE",
-      "titulo": "Testing certificado de origen",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "uBMNV6SbWk6JCpr-RWT_BZgAFcUD",
-      "titulo": "Poner ticket para que el envio de documentos coja el set up de asignacion de brokers del new",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
       "fecha_limite": "",
       "prioridad": 5,
       "deposito": "semanal"
@@ -498,6 +278,16 @@
     }
   ],
   "sin_deposito": [
+    {
+      "id": "K5oyP6hENUK00s4Uo4o0fZgAG49a",
+      "titulo": "no deje confirmar el po si tiene el campo de precio en cero - DV",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "sin_deposito"
+    },
     {
       "id": "Hog7lJy6OUmGRQ0-rG4XCJgAKaL8",
       "titulo": "Incluir columna de peso volumen de la bodega",
