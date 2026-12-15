@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-15T16:57:51.479Z",
+  "generated_at": "2026-12-15T18:58:04.205Z",
   "diaria": [
+    {
+      "id": "5lj5WYAV70yco10GbvNjR5gAIJh4",
+      "titulo": "Asignar el ticket SCAFRESH-4609 ajuste de bodega de movimientos",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "diaria"
+    },
     {
       "id": "d7-82SEPFEKNIcB8SmJyepgAP9E-",
       "titulo": "Error ups en proformas",
@@ -102,6 +112,16 @@
       "deposito": "diaria"
     },
     {
+      "id": "odA5mz00wEahYl2rv03QzpgAHq8B",
+      "titulo": "Ajuste nuevo campo XML certificado fitosanitarios",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "diaria"
+    },
+    {
       "id": "Tqb0gcHkpUezcC8YEtFhP5gAHwEY",
       "titulo": "ejecutar proceso",
       "descripcion": "",
@@ -186,16 +206,6 @@
     {
       "id": "oOpYBIgB0k6BhuIm69P_U5gAPd-D",
       "titulo": "replicar caso de reservas galleria con funza",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "semanal"
-    },
-    {
-      "id": "odA5mz00wEahYl2rv03QzpgAHq8B",
-      "titulo": "Ajuste nuevo campo XML certificado fitosanitarios",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
