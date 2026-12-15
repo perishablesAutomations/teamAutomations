@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:57:50.063Z",
+  "generated_at": "2026-12-15T16:57:51.479Z",
   "diaria": [
     {
       "id": "d7-82SEPFEKNIcB8SmJyepgAP9E-",
@@ -278,6 +278,16 @@
     }
   ],
   "sin_deposito": [
+    {
+      "id": "6MJTwEuPQ0W5Akc4skA8u5gAO3m9",
+      "titulo": "Ajuste de descripción en el documento CR.",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Gualdron, Deybe / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "sin_deposito"
+    },
     {
       "id": "K5oyP6hENUK00s4Uo4o0fZgAG49a",
       "titulo": "no deje confirmar el po si tiene el campo de precio en cero - DV",
