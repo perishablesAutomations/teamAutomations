@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:57:48.302Z",
+  "generated_at": "2026-12-16T16:57:44.429Z",
   "diaria": [
     {
       "id": "5lj5WYAV70yco10GbvNjR5gAIJh4",
@@ -163,6 +163,16 @@
     }
   ],
   "semanal": [
+    {
+      "id": "lH0on4MOb0O7tzc78vrc7ZgACNsg",
+      "titulo": "Documentar ticket dimensiones",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "semanal"
+    },
     {
       "id": "hm6My8DtsECu-MGOolbEg5gAGLxJ",
       "titulo": "FWB peso cobrable KLM PESO_COB",
