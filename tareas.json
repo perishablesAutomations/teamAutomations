@@ -1,16 +1,6 @@
 {
-  "generated_at": "2026-12-17T20:58:01.698Z",
+  "generated_at": "2026-12-17T22:57:53.886Z",
   "diaria": [
-    {
-      "id": "lH0on4MOb0O7tzc78vrc7ZgACNsg",
-      "titulo": "Documentar ticket dimensiones",
-      "descripcion": "",
-      "etiqueta": "",
-      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
-      "fecha_limite": "",
-      "prioridad": 5,
-      "deposito": "diaria"
-    },
     {
       "id": "5lj5WYAV70yco10GbvNjR5gAIJh4",
       "titulo": "Asignar el ticket SCAFRESH-4609 ajuste de bodega de movimientos",
@@ -174,11 +164,31 @@
   ],
   "semanal": [
     {
+      "id": "L42w5of7_0S7H6KfIgnQGpgAN0oD",
+      "titulo": "Asunto correo consignee fruta",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "semanal"
+    },
+    {
       "id": "wR9nNgZyokyAFvlp55TZ65gAOkkU",
       "titulo": "Alerta vencimiento de tarifas",
       "descripcion": "",
       "etiqueta": "",
       "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "semanal"
+    },
+    {
+      "id": "lH0on4MOb0O7tzc78vrc7ZgACNsg",
+      "titulo": "Documentar ticket dimensiones",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Urquijo, Stefany / Kuehne + Nagel / Bog NP-APP",
       "fecha_limite": "",
       "prioridad": 5,
       "deposito": "semanal"
