@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-23T16:58:26.099Z",
+  "generated_at": "2026-12-23T18:58:21.893Z",
   "diaria": [
+    {
+      "id": "fi0AKnjXq0a5ucPdbYDE7pgAEmCl",
+      "titulo": "ajuste tarifa spor",
+      "descripcion": "",
+      "etiqueta": "",
+      "asignado": "Triana, Viviana / Kuehne + Nagel / Bog ZA-OM",
+      "fecha_limite": "",
+      "prioridad": 5,
+      "deposito": "diaria"
+    },
     {
       "id": "5lj5WYAV70yco10GbvNjR5gAIJh4",
       "titulo": "Asignar el ticket SCAFRESH-4609 ajuste de bodega de movimientos",
