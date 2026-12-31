@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galleria · Transmisiones por HAWB</title>
+<style>
+/* KN Booking Module: tokens de color, tipografía y espaciado */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@800&display=swap');
+:root{--navy:#003369;--navy-900:#002954;--blue:#0099da;--blue-400:#008ac4;--green:#08c792;--ok:#24a148;--ok-bg:#e5f7ec;--warn:#f5a524;--danger:#d92d20;
+--gray-50:#f5f5f5;--gray-200:#e5e7eb;--gray-300:#d9d9d9;--gray-400:#d1d5dc;--text:#0a0a0a;--body:#424242;--muted:#6a7282;
+--sans:'Inter',-apple-system,'Segoe UI',Arial,sans-serif;--display:'Open Sans',var(--sans);
+--shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:14px/20px var(--sans);background:var(--gray-50);color:var(--body)}
+.hidden{display:none!important}
+.topbar{background:var(--navy);color:#fff;display:flex;align-items:center;gap:16px;padding:12px 24px;min-height:64px}
+h1{font:600 16px var(--sans)}
+#session{margin-left:auto;display:none;align-items:center;gap:12px;font-size:12px}
+body:has(#searchCard:not(.hidden)) #session{display:flex}
+main{max-width:1120px;margin:0 auto;padding:24px}
+.card{background:#fff;border:2px solid var(--navy);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.card-head{background:linear-gradient(90deg,var(--navy),rgba(0,51,105,.9));color:#fff;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card-head h2{font:600 16px var(--sans)}
+.card-body{padding:16px}
+#loginCard{max-width:380px;margin:48px auto}
+#loginCard form{display:flex;flex-direction:column;gap:12px}
+.panel{background:#fff;border:1px solid var(--gray-400);border-radius:8px;padding:16px}
+#searchCard{margin-bottom:16px}
+#f{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}
+#f .grow{flex:1;min-width:200px}
+label{display:block;font:600 12px/16px var(--sans);color:var(--muted);margin-bottom:4px}
+input{width:100%;height:36px;padding:6px 10px;border:1px solid var(--gray-400);border-radius:8px;font:14px var(--sans);color:var(--text);background:#fff}
+input:focus,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+button{height:36px;padding:6px 16px;border:0;border-radius:8px;background:var(--navy);color:#fff;font:600 12px var(--sans);cursor:pointer}
+button:hover:not(:disabled){background:var(--navy-900)}
+button:disabled{background:var(--gray-300);color:var(--muted);cursor:default}
+#out-session{background:rgba(255,255,255,.18)}
+.msg{padding:10px 16px;border-radius:8px;margin-bottom:16px;border:1px solid var(--blue);background:#fff;color:var(--navy);font-weight:500}
+.msg.ok{border-color:var(--ok);background:var(--ok-bg);color:#155f2a}
+.msg.error{border-color:var(--danger);background:#fdecea;color:#9f1f16}
+#title{font:800 24px/28px var(--display);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.stat b{display:block;font:600 18px/28px var(--sans);color:var(--text)}
+.stat span{font-size:12px;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:4px;font:600 12px var(--sans);background:var(--gray-200);color:var(--body)}
+.badge::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.badge.ok{background:var(--ok-bg);color:#155f2a}.badge.ok::before{background:var(--ok)}
+.badge.error{background:#fdecea;color:#9f1f16}.badge.error::before{background:var(--danger)}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;margin:16px 0;align-items:start}
+.panel h3{font:600 14px var(--sans);color:var(--navy);margin-bottom:8px}
+#errors{list-style:none}
+#errors li{border-left:4px solid var(--danger);background:#fdecea;padding:8px 12px;border-radius:4px;margin-bottom:6px;color:var(--text)}
+#errors:empty::after{content:'La respuesta no trae errores.';color:var(--muted)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th{background:var(--navy);color:#fff;font-weight:600;text-align:left;padding:8px 12px}
+td{padding:8px 12px;border-bottom:1px solid var(--gray-200);color:var(--text)}
+#awb{font-weight:600;color:var(--text);margin-bottom:8px}
+summary{cursor:pointer;margin-top:12px;color:var(--blue-400);font-weight:600;font-size:12px}
+pre{background:var(--gray-50);border:1px solid var(--gray-200);padding:12px;border-radius:8px;overflow:auto;max-height:320px;font-size:12px;margin-top:8px;color:var(--text)}
+.actions{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+#retry.warn,#retry.warn:hover{background:var(--warn);color:var(--text)}
+#listCard{margin-bottom:16px}#list button{height:28px;padding:4px 12px}
+tr.selected td{background:#e6f4fb}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}.head h3{margin:0}
+button.copy,button.copy:hover:not(:disabled){background:var(--gray-200);color:var(--navy)}
+@media (max-width:760px){.grid{grid-template-columns:1fr}main{padding:16px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <h1>Retransmisión Galleria</h1>
+  <div id="session"><span id="who"></span><button type="button" id="out-session">Cerrar sesión</button></div>
+</header>
+<main>
+<div id="msg" class="msg hidden" role="status"></div>
+<section class="card" id="loginCard">
+  <div class="card-head"><h2>Acceso del equipo</h2></div>
+  <div class="card-body"><form id="login">
+    <div><label for="user">Usuario</label><input id="user" autocomplete="username" required></div>
+    <div><label for="pass">Contraseña</label><input id="pass" type="password" autocomplete="current-password" required></div>
+    <button id="enter">Entrar</button>
+  </form></div>
+</section>
+<section class="panel hidden" id="searchCard">
+  <form id="f">
+    <div class="grow"><label for="hawb">HAWB</label><input id="hawb" placeholder="BOG-07429241"></div>
+    <div class="grow"><label for="po">Número de PO</label><input id="po" maxlength="50" placeholder="Si no tienes la HAWB"></div>
+    <div><label for="from">Desde</label><input id="from" type="date" required></div>
+    <div><label for="to">Hasta</label><input id="to" type="date" required></div>
+    <button id="search">Buscar</button>
+  </form>
+</section>
+<section class="panel hidden" id="listCard">
+  <h3 id="listTitle"></h3><div class="scroll"><table id="list"></table></div>
+</section>
+<div id="result" class="hidden">
+  <section class="card">
+    <div class="card-head"><h2 id="title"></h2><span id="badge" class="badge"></span></div>
+    <div class="card-body stats" id="meta"></div>
+  </section>
+  <div class="grid">
+    <section class="panel"><div class="head"><h3>Respuesta recibida</h3><button type="button" class="copy" data-copy="out">Copiar JSON</button></div><ul id="errors"></ul>
+      <details><summary>Ver JSON completo</summary><pre id="out"></pre></details></section>
+    <section class="panel"><div class="head"><h3>Datos enviados</h3><button type="button" class="copy" data-copy="in">Copiar JSON</button></div><div id="awb"></div><div class="scroll"><table id="items"></table></div>
+      <details><summary>Ver JSON completo</summary><pre id="in"></pre></details></section>
+  </div>
+  <div class="panel actions"><span id="hint"></span><button type="button" id="retry">Reintentar envío</button></div>
+</div>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+// Dirección del webhook en n8n. Aquí NO van usuarios ni contraseñas.
+const API = 'https://n8n-production-fbb1.up.railway.app/webhook/galleria-app';
+const day = d => d.toLocaleDateString('en-CA', { timeZone: 'America/Bogota' });
+$('to').value = day(new Date());
+$('from').value = day(new Date(Date.now() - 2 * 864e5));
+let current = null, query = null, armed = false;
+let key = ''; // solo en memoria: al recargar se pide de nuevo
+
+function logout(text) {
+  key = ''; $('searchCard').classList.add('hidden'); $('listCard').classList.add('hidden'); $('result').className = 'hidden';
+  $('loginCard').classList.remove('hidden'); say(text, 'error');
+}
+
+const basic = (u, p) => 'Basic ' + btoa(String.fromCharCode(...new TextEncoder().encode(u + ':' + p)));
+const send = (auth, body) => fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: auth }, body: JSON.stringify(body) });
+
+$('login').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  $('enter').disabled = true; say('Validando el acceso…');
+  try {
+    const auth = basic($('user').value.trim(), $('pass').value);
+    const r = await send(auth, {}); // no consulta nada, solo valida el acceso
+    if (r.status === 401 || r.status === 403) return say('Usuario o contraseña incorrectos.', 'error');
+    if (!r.ok) return say('n8n respondió con código ' + r.status + '. Revisa que el flujo esté activo.', 'error');
+    key = auth; $('pass').value = '';
+    $('who').textContent = 'Sesión de ' + $('user').value.trim();
+    $('loginCard').classList.add('hidden'); $('searchCard').classList.remove('hidden'); $('msg').className = 'msg hidden';
+  } catch (e) { say('No pudimos conectar con n8n. Revisa tu red y que el flujo esté activo.', 'error'); }
+  finally { $('enter').disabled = false; }
+});
+
+function say(text, kind) { const m = $('msg'); m.textContent = text; m.className = 'msg ' + (kind || ''); }
+function el(tag, text) { const e = document.createElement(tag); e.textContent = text; return e; }
+function resetRetry() { armed = false; const b = $('retry'); b.textContent = 'Reintentar envío'; b.classList.remove('warn'); }
+
+async function call(body) {
+  const r = await send(key, body);
+  if (r.status === 401 || r.status === 403) return { ok: false, message: 'Tu sesión venció. Entra de nuevo.' };
+  const data = await r.json().catch(() => null);
+  if (!data) throw new Error('n8n no respondió como esperábamos (código ' + r.status + ').');
+  data.message = data.message || '';
+  return data;
+}
+
+const digitsOf = v => { const n = String(v || '').replace(/\D/g, ''); return n.length === 8 ? n : ''; };
+
+function renderList(rows) {
+  $('listCard').classList.toggle('hidden', !rows.length);
+  $('listTitle').textContent = rows.length === 1 ? '1 envío' : rows.length + ' envíos';
+  const head = document.createElement('tr');
+  ['Fecha', 'HAWB', 'PO', 'Booking', 'Método', ''].forEach(v => head.append(el('th', v)));
+  $('list').replaceChildren(head, ...rows.map(row => {
+    const tr = document.createElement('tr');
+    tr.dataset.id = row.transactionId;
+    [row.dateTime, row.hawb, row.po, row.bookingId, row.method].forEach(v => tr.append(el('td', v ?? '—')));
+    const see = el('button', 'Ver'); see.type = 'button';
+    see.addEventListener('click', () => open_(row));
+    const cell = el('td', ''); cell.append(see); tr.append(cell);
+    return tr;
+  }));
+}
+
+function mark(id) { document.querySelectorAll('#list tr').forEach(tr => tr.classList.toggle('selected', tr.dataset.id === id)); }
+
+async function open_(row) {
+  $('result').className = 'hidden'; say('Cargando el envío…');
+  try {
+    const hawb = digitsOf(row.hawb);
+    const d = await call({ ...query, hawb, po: hawb ? '' : query.po, transactionId: row.transactionId });
+    if (/sesión venció/.test(d.message)) return logout(d.message);
+    if (!d.ok || !d.transactionId) return say(d.message || 'No pudimos abrir ese envío. Busca de nuevo.', 'error');
+    render(d); mark(d.transactionId);
+    if (d.message) say(d.message, 'error'); else $('msg').className = 'msg hidden';
+    $('result').scrollIntoView();
+  } catch (e) { say('No pudimos consultar. ' + e.message, 'error'); }
+}
+
+function render(d) {
+  current = d;
+  $('result').className = '';
+  $('title').textContent = d.hawb || 'Booking ' + (d.bookingId || '—');
+  const boxes = (d.input?.items || []).reduce((n, i) => n + (Number(i.boxes) || 0), 0);
+  $('meta').replaceChildren(...[['Fecha de envío', d.dateTime], ['Booking', d.bookingId], ['Método', d.method], ['Cajas', d.input?.items?.length ? boxes : null]].map(([label, value]) => {
+    const box = el('div', ''); box.className = 'stat';
+    box.append(el('span', label), el('b', value ?? '—'));
+    return box;
+  }));
+  const state = d.success === true ? ['Exitosa', 'ok'] : d.success === false ? ['Con error', 'error'] : ['Sin respuesta clara', ''];
+  $('badge').textContent = state[0]; $('badge').className = 'badge ' + state[1];
+  $('errors').replaceChildren(...(d.output?.errorMessages || []).map(e =>
+    el('li', typeof e === 'string' ? e : [e.errorCode, e.reason].filter(Boolean).join(': '))));
+  $('out').textContent = d.output ? (typeof d.output === 'string' ? d.output : JSON.stringify(d.output, null, 2)) : 'No hay archivo Output.';
+  $('in').textContent = d.input ? (typeof d.input === 'string' ? d.input : JSON.stringify(d.input, null, 2)) : 'No hay archivo Input.';
+  $('awb').textContent = d.input?.awb ? 'AWB ' + d.input.awb : '';
+  const rows = (d.input?.items || []).map(i => {
+    const tr = document.createElement('tr');
+    [i.reference, i.productDescription, i.boxes, i.boxType].forEach(v => tr.append(el('td', v ?? '—')));
+    return tr;
+  });
+  if (rows.length) {
+    const head = document.createElement('tr');
+    ['Referencia', 'Descripción', 'Cajas', 'Tipo'].forEach(v => head.append(el('th', v)));
+    rows.unshift(head);
+  }
+  $('items').replaceChildren(...rows);
+  const can = d.canRetry && d.input && typeof d.input === 'object';
+  $('retry').disabled = !can;
+  $('retry').classList.toggle('hidden', d.method !== 'pushLabels');
+  $('hint').textContent = d.method !== 'pushLabels' ? 'Solo consulta: el reintento aplica únicamente a envíos pushLabels.'
+    : can ? 'Revisa el error antes de reintentar. El envío es real.'
+    : d.canRetry ? 'No se puede reintentar: falta el archivo Input.' : 'Solo consulta: hay un envío pushLabels más reciente.';
+  document.querySelectorAll('[data-copy]').forEach(b => b.disabled = !(b.dataset.copy === 'in' ? d.input : d.output));
+  resetRetry();
+}
+
+async function search() {
+  $('search').disabled = true; $('result').className = 'hidden'; $('listCard').classList.add('hidden');
+  say('Buscando la última transmisión…');
+  try {
+    const d = await call(query);
+    if (!d.ok && /sesión venció/.test(d.message)) return logout(d.message);
+    if (!d.ok) return say(d.message, 'error');
+    const rows = d.list || [];
+    if (d.transactionId) { render(d); }
+    renderList(query.hawb && !query.po && rows.length < 2 ? [] : rows); mark(d.transactionId);
+    if (d.message) say(d.message, 'error'); else $('msg').className = 'msg hidden';
+  } catch (e) { say('No pudimos consultar. ' + e.message, 'error'); }
+  finally { $('search').disabled = false; }
+}
+
+$('out-session').addEventListener('click', () => location.reload());
+
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+  const text = $(b.dataset.copy).textContent;
+  try { await navigator.clipboard.writeText(text); b.textContent = 'Copiado'; }
+  catch (e) { b.textContent = 'No se pudo copiar'; }
+  setTimeout(() => b.textContent = 'Copiar JSON', 2000);
+}));
+
+$('f').addEventListener('submit', ev => {
+  ev.preventDefault();
+  query = { action: 'buscar', hawb: $('hawb').value.trim(), po: $('po').value.trim(), dateFrom: $('from').value, dateTo: $('to').value };
+  if (!query.hawb && !query.po) return say('Escribe una HAWB o un número de PO.', 'error');
+  search();
+});
+
+$('retry').addEventListener('click', async () => {
+  const b = $('retry');
+  if (!armed) {
+    armed = true; b.classList.add('warn');
+    b.textContent = current.success === true ? 'Ya fue exitosa. Clic de nuevo para enviar otra vez' : 'Clic de nuevo para confirmar el envío';
+    return;
+  }
+  b.disabled = true; $('search').disabled = true; say('Enviando… no cierres esta pantalla.');
+  try {
+    const r = await call({ ...query, hawb: digitsOf(current.hawb), action: 'reintentar', transactionId: current.transactionId, force: current.success === true });
+    if (/sesión venció/.test(r.message)) return logout(r.message);
+    query = { ...query, hawb: digitsOf(current.hawb), po: '' }; $('hawb').value = current.hawb; $('po').value = '';
+    await search();
+    say(r.message, r.ok ? 'ok' : 'error');
+  } catch (e) {
+    say('No sabemos si el envío llegó. Busca de nuevo la HAWB antes de reintentar. ' + e.message, 'error');
+    $('result').className = 'hidden';
+  } finally { $('search').disabled = false; resetRetry(); }
+});
+</script>
+</body>
+</html>
